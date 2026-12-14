@@ -29831,6 +29831,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1112620393}
   - component: {fileID: 1112620394}
+  - component: {fileID: 1112620395}
   m_Layer: 0
   m_Name: "\u4F5C\u54C1H"
   m_TagString: Untagged
@@ -29847,7 +29848,7 @@ Transform:
   m_GameObject: {fileID: 1112620392}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0.4, y: 3, z: -3.4}
+  m_LocalPosition: {x: 0.23, y: 3, z: -4.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -29874,6 +29875,39 @@ MonoBehaviour:
   labelMedia: 
   boardSlotSize: {x: 3, y: 3}
   labelSlotSize: {x: 0.6, y: 0.8}
+--- !u!114 &1112620395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1112620392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32945db4806b431385c16f238bdef2ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hairMaterial: {fileID: 2100000, guid: 7eedaff811de4c308bd53be7541f2118, type: 2}
+  surface: {fileID: 2143628443}
+  hideSurface: 1
+  shellCount: 14
+  fieldResolution: 96
+  maxColonies: 6
+  spreadSpeed: 0.05
+  erodeDelay: 35
+  erodeSpeed: 0.06
+  colonyRadius: {x: 0.8, y: 2.2}
+  spawnInterval: {x: 4, y: 10}
+  frontSoftness: 0.15
+  edgeNoise: 0.35
+  timeScale: 1
+  absorbNearbyColors: 1
+  influenceRadius: 2.5
+  influenceFalloff: 1.5
+  sampleInterval: 1
+  colorSmoothing: 2
+  saturationBoost: 1.4
+  tintResolution: 32
 --- !u!1 &1114217256
 GameObject:
   m_ObjectHideFlags: 0
@@ -53743,7 +53777,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2073396977
 Transform:
   m_ObjectHideFlags: 0
@@ -54957,7 +54991,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2135179019
 Transform:
   m_ObjectHideFlags: 0
@@ -55148,7 +55182,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3, y: 3, z: 0.002}
+  m_LocalScale: {x: 12.8, y: 7.2, z: 0.002}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1112620393}
@@ -55375,25 +55409,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2145065284}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1660057539 &9223372036854775807
-SceneRoots:
-  m_ObjectHideFlags: 0
-  m_Roots:
-  - {fileID: 1427251545}
-  - {fileID: 714585986}
-  - {fileID: 1171269470}
-  - {fileID: 1694115844}
-  - {fileID: 1777493979}
-  - {fileID: 1019016234}
-  - {fileID: 1563313946}
-  - {fileID: 1266222065}
-  - {fileID: 1239804753}
-  - {fileID: 1948857530}
-  - {fileID: 559035129}
-  - {fileID: 848745746}
-  - {fileID: 2065960992}
-  - {fileID: 428307994}
-  - {fileID: 1928161497}
 --- !u!1 &3000000001
 GameObject:
   m_ObjectHideFlags: 0
@@ -55608,8 +55623,8 @@ BoxCollider:
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3000000011}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!114 &3000000021
@@ -55622,8 +55637,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5b8cc57b9b2d5b4a7c9a37ab2848875d, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   slides:
   - {fileID: 2800000, guid: 9719185d848d209d8f774103d13b1d4a, type: 3}
   - {fileID: 2800000, guid: 86e100901d23663ddc4f29d178fe675d, type: 3}
@@ -55641,8 +55656,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5b8cc57b9b2d5b4a7c9a37ab2848875d, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   slides:
   - {fileID: 2800000, guid: 933b6420767f28dd6183b46fc0ac8033, type: 3}
   - {fileID: 2800000, guid: 4118fa42c31a5de330cd8d4491b1ee8a, type: 3}
@@ -55660,8 +55675,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5b8cc57b9b2d5b4a7c9a37ab2848875d, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   slides:
   - {fileID: 2800000, guid: c404680c2231e234be295963418a731a, type: 3}
   - {fileID: 2800000, guid: 41df528f131906b36d0c40df7aedc382, type: 3}
@@ -55679,8 +55694,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5b8cc57b9b2d5b4a7c9a37ab2848875d, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   slides:
   - {fileID: 2800000, guid: 7e2d1d4abcc9309fae3a00e5170af59c, type: 3}
   - {fileID: 2800000, guid: 621141034c63270f18a679408ecce913, type: 3}
@@ -55710,15 +55725,36 @@ VideoPlayer:
   m_TimeUpdateMode: 2
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 0
-  m_TargetAudioSources: []
-  m_DirectAudioVolumes: []
-  m_Url:
-  m_EnabledAudioTracks:
-  m_DirectAudioMutes:
-  m_ControlledAudioTrackCount: 0
+  m_TargetAudioSources:
+  - {fileID: 0}
+  m_DirectAudioVolumes:
+  - 1
+  m_Url: 
+  m_EnabledAudioTracks: 01
+  m_DirectAudioMutes: 00
+  m_ControlledAudioTrackCount: 1
   m_PlayOnAwake: 1
   m_SkipOnDrop: 1
   m_Looping: 1
   m_WaitForFirstFrame: 1
   m_FrameReadyEventEnabled: 0
   m_VideoShaders: []
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 1427251545}
+  - {fileID: 714585986}
+  - {fileID: 1171269470}
+  - {fileID: 1694115844}
+  - {fileID: 1777493979}
+  - {fileID: 1019016234}
+  - {fileID: 1563313946}
+  - {fileID: 1266222065}
+  - {fileID: 1239804753}
+  - {fileID: 1948857530}
+  - {fileID: 559035129}
+  - {fileID: 848745746}
+  - {fileID: 2065960992}
+  - {fileID: 428307994}
+  - {fileID: 1928161497}
