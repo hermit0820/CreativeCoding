@@ -26199,6 +26199,8 @@ GameObject:
   - component: {fileID: 959462171}
   - component: {fileID: 959462170}
   - component: {fileID: 959462173}
+  - component: {fileID: 959462175}
+  - component: {fileID: 959462174}
   m_Layer: 0
   m_Name: "\u5C55\u677F"
   m_TagString: Untagged
@@ -26329,6 +26331,46 @@ VideoPlayer:
   m_WaitForFirstFrame: 1
   m_FrameReadyEventEnabled: 0
   m_VideoShaders: []
+--- !u!114 &959462174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 959462168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0319a847a7524f2a8dba940d2c58337, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipOffset: 0.07
+  touchFront: 0.03
+  touchBehind: 0.06
+  dripReach: 0.8
+  dripInterval: 0.1
+  scratchVibration: 0.35
+  mouseInEditor: 1
+--- !u!114 &959462175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 959462168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55827490da54940419d0d2dc46761399, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  seed: 20261208
+  environment: 0
+  rustLeftAfterScratch: 0.05
+  stepsPerSecond: 6
+  maxStepsPerFrame: 3
+  textureFps: 30
+  persist: 1
+  saveIntervalSeconds: 30
+  saveFile: rust_group1_F.bin
 --- !u!1 &963816785
 GameObject:
   m_ObjectHideFlags: 0
@@ -55375,25 +55417,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2145065284}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1660057539 &9223372036854775807
-SceneRoots:
-  m_ObjectHideFlags: 0
-  m_Roots:
-  - {fileID: 1427251545}
-  - {fileID: 714585986}
-  - {fileID: 1171269470}
-  - {fileID: 1694115844}
-  - {fileID: 1777493979}
-  - {fileID: 1019016234}
-  - {fileID: 1563313946}
-  - {fileID: 1266222065}
-  - {fileID: 1239804753}
-  - {fileID: 1948857530}
-  - {fileID: 559035129}
-  - {fileID: 848745746}
-  - {fileID: 2065960992}
-  - {fileID: 428307994}
-  - {fileID: 1928161497}
 --- !u!1 &3000000001
 GameObject:
   m_ObjectHideFlags: 0
@@ -55608,8 +55631,8 @@ BoxCollider:
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3000000011}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!114 &3000000021
@@ -55622,8 +55645,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5b8cc57b9b2d5b4a7c9a37ab2848875d, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   slides:
   - {fileID: 2800000, guid: 9719185d848d209d8f774103d13b1d4a, type: 3}
   - {fileID: 2800000, guid: 86e100901d23663ddc4f29d178fe675d, type: 3}
@@ -55641,8 +55664,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5b8cc57b9b2d5b4a7c9a37ab2848875d, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   slides:
   - {fileID: 2800000, guid: 933b6420767f28dd6183b46fc0ac8033, type: 3}
   - {fileID: 2800000, guid: 4118fa42c31a5de330cd8d4491b1ee8a, type: 3}
@@ -55660,8 +55683,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5b8cc57b9b2d5b4a7c9a37ab2848875d, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   slides:
   - {fileID: 2800000, guid: c404680c2231e234be295963418a731a, type: 3}
   - {fileID: 2800000, guid: 41df528f131906b36d0c40df7aedc382, type: 3}
@@ -55679,8 +55702,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5b8cc57b9b2d5b4a7c9a37ab2848875d, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   slides:
   - {fileID: 2800000, guid: 7e2d1d4abcc9309fae3a00e5170af59c, type: 3}
   - {fileID: 2800000, guid: 621141034c63270f18a679408ecce913, type: 3}
@@ -55710,15 +55733,36 @@ VideoPlayer:
   m_TimeUpdateMode: 2
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 0
-  m_TargetAudioSources: []
-  m_DirectAudioVolumes: []
-  m_Url:
-  m_EnabledAudioTracks:
-  m_DirectAudioMutes:
-  m_ControlledAudioTrackCount: 0
+  m_TargetAudioSources:
+  - {fileID: 0}
+  m_DirectAudioVolumes:
+  - 1
+  m_Url: 
+  m_EnabledAudioTracks: 01
+  m_DirectAudioMutes: 00
+  m_ControlledAudioTrackCount: 1
   m_PlayOnAwake: 1
   m_SkipOnDrop: 1
   m_Looping: 1
   m_WaitForFirstFrame: 1
   m_FrameReadyEventEnabled: 0
   m_VideoShaders: []
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 1427251545}
+  - {fileID: 714585986}
+  - {fileID: 1171269470}
+  - {fileID: 1694115844}
+  - {fileID: 1777493979}
+  - {fileID: 1019016234}
+  - {fileID: 1563313946}
+  - {fileID: 1266222065}
+  - {fileID: 1239804753}
+  - {fileID: 1948857530}
+  - {fileID: 559035129}
+  - {fileID: 848745746}
+  - {fileID: 2065960992}
+  - {fileID: 428307994}
+  - {fileID: 1928161497}
