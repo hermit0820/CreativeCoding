@@ -29890,14 +29890,14 @@ MonoBehaviour:
   hairMaterial: {fileID: 2100000, guid: 7eedaff811de4c308bd53be7541f2118, type: 2}
   surface: {fileID: 2143628443}
   hideSurface: 1
-  shellCount: 16
-  fieldResolution: 64
+  shellCount: 14
+  fieldResolution: 96
   maxColonies: 6
-  spreadSpeed: 0.04
-  erodeDelay: 30
-  erodeSpeed: 0.05
-  colonyRadius: {x: 0.8, y: 1.8}
-  spawnInterval: {x: 6, y: 16}
+  spreadSpeed: 0.05
+  erodeDelay: 35
+  erodeSpeed: 0.06
+  colonyRadius: {x: 0.8, y: 2.2}
+  spawnInterval: {x: 4, y: 10}
   frontSoftness: 0.15
   edgeNoise: 0.35
   timeScale: 1
