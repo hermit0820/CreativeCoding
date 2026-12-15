@@ -41,7 +41,7 @@ public class CubeGuide : MonoBehaviour
     [Tooltip("到達後停留幾秒再前往下一件")]
     public float dwellSeconds = 10f;
     [Tooltip("帶路時立方體的邊長（公尺）")]
-    public float guideSize = 0.25f;
+    public float guideSize = 0.18f;
     [Tooltip("移動的最高速度（公尺／秒）")]
     public float maxSpeed = 1.2f;
     public float bobAmplitude = 0.03f;

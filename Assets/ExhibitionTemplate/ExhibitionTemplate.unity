@@ -5559,9 +5559,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 185790683}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.0000009536745, y: 0, z: -0.0000009536742}
-  m_LocalScale: {x: 1.6, y: 0.90000004, z: 0.002}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 4, y: 2.25, z: 0.002}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 929688688}
@@ -10005,7 +10005,7 @@ MonoBehaviour:
   description: 
   boardMedia: 
   labelMedia: 
-  boardSlotSize: {x: 0.8, y: 0.8}
+  boardSlotSize: {x: 0.45, y: 0.45}
   labelSlotSize: {x: 0.6, y: 0.8}
 --- !u!1 &361355598
 GameObject:
@@ -11812,7 +11812,7 @@ Transform:
   m_GameObject: {fileID: 424612445}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.85, y: 0, z: 0}
+  m_LocalPosition: {x: -0.67499995, y: 0, z: 0}
   m_LocalScale: {x: 0.6, y: 0.8, z: 0.002}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -25434,7 +25434,7 @@ Transform:
   m_GameObject: {fileID: 929688687}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -5.18, y: 1.8, z: -4.5}
+  m_LocalPosition: {x: -4.7002473, y: 2, z: -5.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -25459,7 +25459,7 @@ MonoBehaviour:
   description: "\u9577\u77ED\u91DD\u7684\u91DD\u8173\u7D2F\u7A4D\uFF0C\u4F7F\u5C71\u8108\u7684\u7D0B\u7406\u9010\u6F38\u6D6E\u73FE\uFF0C\u6BCF\u5C64\u5C71\u5DD2\u90FD\u878D\u5165\u4E00\u4E9B\u4E0D\u540C\u7684\u7684\u984F\u8272\uFF0C\u4F4D\u6709\u5E8F\u4EA4\u7E54\u7684\u7DDA\u689D\u5275\u9020\u51FA\u66F4\u591A\u6A23\u7684\u984F\u8272\u7D44\u5408\u3002\u96A8\u6642\u9593\u63A8\u9032\uFF0C\u65B0\u7684\u91DD\u8173\u6703\u8986\u84CB\u5E95\u4E0B\u7684\u98A8\u666F\uFF0C\u7A1C\u7DDA\u53EF\u80FD\u5728\u67D0\u523B\u4EA4\u932F\uFF0C\u5C71\u666F\u56E0\u6B64\u4E0D\u65B7\u7684\u91CD\u5851\u3001\u4EA4\u758A\u8207\u8F49\u8B8A\u3002"
   boardMedia: "Assets/Works/group1/\u4F5C\u54C1D/\u5C55\u677F.mp4"
   labelMedia: "Assets/Works/group1/\u4F5C\u54C1D/\u8AAA\u660E\u724C.png"
-  boardSlotSize: {x: 1.6, y: 1.6}
+  boardSlotSize: {x: 4, y: 2.25}
   labelSlotSize: {x: 0.6, y: 0.8}
 --- !u!1 &930787727
 GameObject:
@@ -27455,7 +27455,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
+  m_LocalScale: {x: 0.45, y: 0.45, z: 0.45}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1579188511}
@@ -27579,7 +27579,7 @@ MonoBehaviour:
   dockRadius: 1.2
   arriveRadius: 1.8
   dwellSeconds: 10
-  guideSize: 0.25
+  guideSize: 0.18
   maxSpeed: 1.2
   bobAmplitude: 0.03
   tumbleDegreesPerSecond: {x: 5, y: 14, z: 3}
@@ -35641,7 +35641,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1344639345
 Transform:
   m_ObjectHideFlags: 0
@@ -37885,8 +37885,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1437603776}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.2499992, y: -0.4000001, z: -0.0000010728836}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.3785715, y: -0.6, z: 0}
   m_LocalScale: {x: 0.4571429, y: 0.8, z: 0.002}
   m_ConstrainProportionsScale: 0
   m_Children: []
