@@ -506,8 +506,10 @@ public class StainedGlass : MonoBehaviour
         rb.interpolation=RigidbodyInterpolation.Interpolate;
         Vector3 away=shard.transform.position-hitWorld;
         if (away.sqrMagnitude < .001f) away=Random.onUnitSphere;
-        rb.AddForce(away.normalized*shardImpulse + transform.forward*Random.Range(-.35f,.35f) + Vector3.down*Random.Range(.05f,.3f),ForceMode.Impulse);
-        rb.AddTorque(Random.insideUnitSphere*shardTorque,ForceMode.Impulse);
+        // VelocityChange: shardImpulse / shardTorque are speeds (m/s, rad/s), independent of shard mass.
+        // With ForceMode.Impulse almost every shard sits at the 0.025 kg minimum and flies off at ~50 m/s.
+        rb.AddForce(away.normalized*shardImpulse + transform.forward*Random.Range(-.35f,.35f) + Vector3.down*Random.Range(.05f,.3f),ForceMode.VelocityChange);
+        rb.AddTorque(Random.insideUnitSphere*shardTorque,ForceMode.VelocityChange);
         Destroy(shard,shardLifetime);
     }
 
