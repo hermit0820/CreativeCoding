@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Rendering;
+using UnityEngine.SceneManagement;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -13,6 +14,42 @@ using UnityEngine.InputSystem;
 [DisallowMultipleComponent]
 public class StainedGlass : MonoBehaviour
 {
+    // The shared scene contains a placeholder, not a serialized glass component.
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    private static void RegisterExhibit()
+    {
+        SceneManager.sceneLoaded -= InstallExhibit;
+        SceneManager.sceneLoaded += InstallExhibit;
+    }
+
+    private static void InstallExhibit(Scene scene, LoadSceneMode mode)
+    {
+        if (scene.path != "Assets/ExhibitionTemplate/ExhibitionTemplate.unity") return;
+        foreach (GameObject root in scene.GetRootGameObjects())
+        {
+            if (root.name != "exhibition") continue;
+            Transform slot = root.transform.Find("group1/作品G");
+            if (slot == null) continue;
+            Transform board = slot.Find("展板");
+            if (board == null || !board.TryGetComponent(out MeshRenderer display)) return;
+
+            StainedGlass glass = slot.GetComponentInChildren<StainedGlass>(true);
+            if (glass == null)
+            {
+                Transform mount = new GameObject("StainedGlass").transform;
+                mount.SetParent(slot, false);
+                mount.SetLocalPositionAndRotation(board.localPosition, board.localRotation);
+                glass = mount.gameObject.AddComponent<StainedGlass>();
+                glass.width = Mathf.Abs(board.localScale.x);
+                glass.height = Mathf.Abs(board.localScale.y);
+            }
+            glass.placeholder = display;
+            return;
+        }
+    }
+
+    private MeshRenderer placeholder;
+
     [Header("Artwork size (local units)")]
     public float width = 2.666666f;
     public float height = 2f;
@@ -70,6 +107,13 @@ public class StainedGlass : MonoBehaviour
 
         CreateMaterials(shader);
         BuildWindow();
+        // Leave the label intact. The solid board would also block rays and falling shards.
+        if (placeholder != null && panes.Count > 0)
+        {
+            placeholder.enabled = false;
+            if (placeholder.TryGetComponent(out BoxCollider solidBoard))
+                solidBoard.enabled = false;
+        }
         // Only hide a legacy display surface belonging to this artwork.
         foreach (Transform child in transform)
             if (child.name == "Glass pane" && child.TryGetComponent(out MeshRenderer oldPane))
