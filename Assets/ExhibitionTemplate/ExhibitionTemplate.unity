@@ -5543,6 +5543,7 @@ GameObject:
   - component: {fileID: 185790687}
   - component: {fileID: 185790686}
   - component: {fileID: 185790685}
+  - component: {fileID: 185790688}
   m_Layer: 0
   m_Name: "\u5C55\u677F"
   m_TagString: Untagged
@@ -5560,7 +5561,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.6, y: 1.6, z: 0.002}
+  m_LocalScale: {x: 1.6, y: 0.90000004, z: 0.002}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 929688688}
@@ -5639,6 +5640,42 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 185790683}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!328 &185790688
+VideoPlayer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 185790683}
+  m_Enabled: 1
+  m_VideoClip: {fileID: 32900000, guid: bed81960868c242c699e8b98476b3c7d, type: 3}
+  m_TargetCameraAlpha: 1
+  m_TargetCamera3DLayout: 0
+  m_TargetCamera: {fileID: 0}
+  m_TargetTexture: {fileID: 0}
+  m_TimeReference: 0
+  m_TargetMaterialRenderer: {fileID: 185790685}
+  m_TargetMaterialProperty: _BaseMap
+  m_RenderMode: 3
+  m_AspectRatio: 2
+  m_DataSource: 0
+  m_TimeUpdateMode: 2
+  m_PlaybackSpeed: 1
+  m_AudioOutputMode: 0
+  m_TargetAudioSources:
+  - {fileID: 0}
+  m_DirectAudioVolumes:
+  - 1
+  m_Url: 
+  m_EnabledAudioTracks: 01
+  m_DirectAudioMutes: 00
+  m_ControlledAudioTrackCount: 1
+  m_PlayOnAwake: 1
+  m_SkipOnDrop: 1
+  m_Looping: 1
+  m_WaitForFirstFrame: 1
+  m_FrameReadyEventEnabled: 0
+  m_VideoShaders: []
 --- !u!1 &185940151
 GameObject:
   m_ObjectHideFlags: 0
@@ -25331,11 +25368,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7d35eb5ade59ee84399e4d37cc5fd1b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  title: 
-  artist: 
-  description: 
-  boardMedia: 
-  labelMedia: 
+  title: "\u523A\u7E61\u5C71\u666F"
+  artist: "\u5289\u6B23\u59A4"
+  description: "\u9577\u77ED\u91DD\u7684\u91DD\u8173\u7D2F\u7A4D\uFF0C\u4F7F\u5C71\u8108\u7684\u7D0B\u7406\u9010\u6F38\u6D6E\u73FE\uFF0C\u6BCF\u5C64\u5C71\u5DD2\u90FD\u878D\u5165\u4E00\u4E9B\u4E0D\u540C\u7684\u7684\u984F\u8272\uFF0C\u4F4D\u6709\u5E8F\u4EA4\u7E54\u7684\u7DDA\u689D\u5275\u9020\u51FA\u66F4\u591A\u6A23\u7684\u984F\u8272\u7D44\u5408\u3002\u96A8\u6642\u9593\u63A8\u9032\uFF0C\u65B0\u7684\u91DD\u8173\u6703\u8986\u84CB\u5E95\u4E0B\u7684\u98A8\u666F\uFF0C\u7A1C\u7DDA\u53EF\u80FD\u5728\u67D0\u523B\u4EA4\u932F\uFF0C\u5C71\u666F\u56E0\u6B64\u4E0D\u65B7\u7684\u91CD\u5851\u3001\u4EA4\u758A\u8207\u8F49\u8B8A\u3002"
+  boardMedia: "Assets/Works/group1/\u4F5C\u54C1D/\u5C55\u677F.mp4"
+  labelMedia: "Assets/Works/group1/\u4F5C\u54C1D/\u8AAA\u660E\u724C.png"
   boardSlotSize: {x: 1.6, y: 1.6}
   labelSlotSize: {x: 0.6, y: 0.8}
 --- !u!1 &930787727
@@ -37370,7 +37407,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -1.25, y: -0.4, z: 0}
-  m_LocalScale: {x: 0.6, y: 0.8, z: 0.002}
+  m_LocalScale: {x: 0.4571429, y: 0.8, z: 0.002}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 929688688}
