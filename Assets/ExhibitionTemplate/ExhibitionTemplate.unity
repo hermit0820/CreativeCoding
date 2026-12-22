@@ -14342,7 +14342,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &511248627
 Transform:
   m_ObjectHideFlags: 0
@@ -14351,13 +14351,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 511248626}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.95, y: -1.1, z: 0}
+  m_LocalRotation: {x: -0.5, y: 0.5, z: -0.5, w: 0.5}
+  m_LocalPosition: {x: -4.8, y: 3.57, z: 1.6}
   m_LocalScale: {x: 0.6, y: 0.8, z: 0.002}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1112620393}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: -90}
 --- !u!23 &511248628
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -30142,11 +30142,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7d35eb5ade59ee84399e4d37cc5fd1b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  title: 
-  artist: 
-  description: 
+  title: "\u6BDB\u6BDB\u5BC6\u78BC"
+  artist: "61326005L \u9673\u5EFA\u4E2D"
+  description: "\u5728\u751F\u6210\u5F0F\u85DD\u8853\u4F5C\u54C1\u7684 NFT \u5E02\u5834\u5168\u76DB\u6642\u671F\u66FE\u7D93\u6D41\u50B3\u904E\u4E00\u53E5\u50B3\u8AAA\uFF1A\u300C\u53EA\u8981\u4F5C\u54C1\u770B\u8D77\u4F86\u6BDB\u6BDB\u7684\uFF0C\u6709\u500B\u592A\u967D\u6709\u500B\u5C4B\u9802\u5C31\u6703\u8CE3\u5F97\u5F88\u597D\u3002\u300D\u65E9\u671F\u7684\u7A0B\u5F0F\u85DD\u8853\u591A\u6578\u5145\u6EFF\u5E7E\u4F55\u7684\u7DDA\u689D\u8272\u584A\uFF0C\u770B\u8D77\u4F86\u5F88\u79D1\u6280\u8207\u6578\u5B78\uFF0C\u4F46\u5728\u7576\u6642\u5E02\u5834\u537B\u559C\u6B61\u63A5\u8FD1\u65BC\u50B3\u7D71\u85DD\u8853\u7684\u98A8\u683C\u3002"
   boardMedia: 
-  labelMedia: 
+  labelMedia: "Assets/Works/group1/\u4F5C\u54C1H/\u8AAA\u660E\u724C.png"
   boardSlotSize: {x: 10.4, y: 5.85}
   labelSlotSize: {x: 0.6, y: 0.8}
 --- !u!114 &1112620395
@@ -56155,7 +56155,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -0.74}
-  m_LocalScale: {x: 10.4, y: 5.85, z: 0.002}
+  m_LocalScale: {x: 10.7, y: 9.22, z: 0.002}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1112620393}
